@@ -1,0 +1,6 @@
+source "https://rubygems.org"
+
+# Deliberately old candidate pins for static security-scanner calibration.
+gem "rails", "5.2.4"
+gem "rack", "2.0.8"
+gem "nokogiri", "1.10.10"
